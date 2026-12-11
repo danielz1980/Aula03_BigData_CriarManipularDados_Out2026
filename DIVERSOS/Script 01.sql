@@ -23,3 +23,7 @@ AND `Preço Unitario` < 26;
 
 SELECT * FROM cadastro_produtos
 WHERE Produto LIKE '%TV%';
+
+SELECT * FROM cadastro_produtos
+WHERE `Tipo do Produto` = 'Notebook'
+AND (Marca = 'HP' OR Marca = 'Dell')
